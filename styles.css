@@ -1,0 +1,159 @@
+/* styles.css: Vibrant, Uniform Stylesheet */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;500&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); /* Vibrant gradient bg */
+    color: #2c3e50;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.vibrant-header {
+    background: linear-gradient(135deg, #4A90E2 0%, #50E3C2 100%); /* Electric blue-green gradient */
+    color: white;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.vibrant-header h1 {
+    font-family: 'Orbitron', monospace; /* Futuristic font for name */
+    margin: 0;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover, nav a.active {
+    background: rgba(255,255,255,0.2);
+    transform: scale(1.05);
+}
+
+.notebook-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background: rgba(255,255,255,0.95); /* Semi-transparent for vibrancy */
+    background-image: linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px); /* Subtle notebook lines */
+    background-size: 100% 20px, 20px 100%;
+    border: 3px solid #4A90E2;
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    min-height: 80vh;
+}
+
+.vibrant-card {
+    background: linear-gradient(145deg, #ffffff 0%, #f8f9ff 100%);
+    padding: 25px;
+    border-radius: 12px;
+    margin: 20px 0;
+    box-shadow: 0 6px 20px rgba(74, 144, 226, 0.2);
+    transition: transform 0.3s ease;
+}
+
+.vibrant-card:hover {
+    transform: translateY(-5px);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input, select, textarea, button {
+    margin: 10px 0;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    width: 100%;
+    max-width: 350px;
+}
+
+input:focus, select:focus {
+    border-color: #4A90E2;
+    box-shadow: 0 0 10px rgba(74, 144, 226, 0.3);
+    outline: none;
+}
+
+button {
+    background: linear-gradient(135deg, #FF6B35 0%, #F7931E 100%); /* Sunny orange gradient */
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 18px;
+    border-radius: 25px;
+    padding: 15px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 15px rgba(255, 107, 53, 0.4);
+}
+
+.vibrant-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background: linear-gradient(135deg, #4A90E2 0%, #50E3C2 100%);
+    color: white;
+    font-weight: 500;
+}
+
+.vibrant-img {
+    max-width: 100%;
+    height: auto;
+    margin: 20px auto;
+    display: block;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.vibrant-img:hover {
+    transform: scale(1.05);
+}
+
+.vibrant-frame {
+    border: 3px solid #4A90E2;
+    border-radius: 12px;
+    margin: 20px 0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Fury Level Colors */
+.breeze { color: #50E3C2; font-weight: bold; } /* Calm teal */
+.storm { color: #F7931E; font-weight: bold; } /* Energetic orange */
+.blaze { color: #FF6B35; font-weight: bold; } /* Fiery red

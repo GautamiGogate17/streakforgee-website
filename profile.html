@@ -1,0 +1,61 @@
+<!-- profile.html: Profile Page - "Glory Vault" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreakForge: Glory Vault</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="vibrant-header">
+        <h1><strong>🔥 StreakForge Glory Vault</strong></h1>
+        <p><em>Behold your forged badges and inferno stats!</em></p>
+        <nav>
+            <a href="index.html">Ignite Journey</a> |
+            <a href="dashboard.html">Quest Forge</a> |
+            <a href="profile.html" class="active">Glory Vault</a>
+        </nav>
+    </header>
+
+    <main class="notebook-container">
+        <section id="profile-info" class="vibrant-card">
+            <h2><u>Your Warrior Profile</u></h2>
+            <p id="profileBio"><em>Quest Name:</em> <strong id="profileName">Unknown Hero</strong></p>
+            <div id="profileBadges">
+                <!-- Glory Badges from JS -->
+            </div>
+        </section>
+
+        <!-- Table: Inferno Stats -->
+        <table class="vibrant-table">
+            <caption><b>Inferno Stats Overview</b></caption>
+            <thead>
+                <tr>
+                    <th>Legend</th>
+                    <th>Glory Count</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Total Quests Forged</td>
+                    <td id="totalTasks">0</td>
+                </tr>
+                <tr>
+                    <td>Forge Badges Claimed</td>
+                    <td id="totalBadges">0</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Image: Vibrant profile avatar -->
+        <img src="https://via.placeholder.com/200x200/9B59B6/FFFFFF?text=👤+Warrior" alt="Glory Warrior Avatar" class="vibrant-img">
+    </main>
+
+    <footer>
+        <p>&copy; 2023 StreakForge. Forge your destiny! 🔥</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

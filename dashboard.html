@@ -1,0 +1,86 @@
+<!-- dashboard.html: Main Dashboard - "Quest Forge" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StreakForge: Quest Forge</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="vibrant-header">
+        <h1><strong>🔥 StreakForge Quest Forge</strong></h1>
+        <p><em>Build your empire of quests with blaze-level intensity and deadline doomsdays!</em></p>
+        <nav>
+            <a href="index.html">Ignite Journey</a> |
+            <a href="dashboard.html" class="active">Quest Forge</a> |
+            <a href="profile.html">Glory Vault</a>
+        </nav>
+    </header>
+
+    <main class="notebook-container">
+        <section id="task-form" class="vibrant-card">
+            <h2><u>Forge a New Quest</u></h2>
+            <form id="taskForm" onsubmit="addTask(event)">
+                <label for="taskTitle">Quest Title:</label>
+                <input type="text" id="taskTitle" required placeholder="e.g., Conquer the Code Dragon">
+
+                <label for="intensity">Intensity Level:</label>
+                <select id="intensity" required>
+                    <option value="">Choose Fury</option>
+                    <option value="breeze">Breeze (Chill Vibes)</option>
+                    <option value="storm">Storm (Energized Push)</option>
+                    <option value="blaze">Blaze (Epic Fury)</option>
+                </select>
+
+                <label for="deadline">Deadline Doomsday:</label>
+                <input type="date" id="deadline" required>
+
+                <label for="reminder">Echo Alert (Reminder):</label>
+                <input type="checkbox" id="reminder">
+
+                <button type="submit">Launch Quest</button>
+            </form>
+        </section>
+
+        <section id="tasks-list" class="vibrant-card">
+            <h2><strong>Your Quest Ledger</strong></h2>
+            <table id="tasksTable" class="vibrant-table">
+                <thead>
+                    <tr>
+                        <th>Quest</th>
+                        <th>Fury Level</th>
+                        <th>Doomsday</th>
+                        <th>Echo Alert</th>
+                        <th>Conquered?</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="tasksBody">
+                    <!-- Quests populated by JS -->
+                </tbody>
+            </table>
+        </section>
+
+        <section id="streak-section" class="vibrant-card">
+            <h2><em>Streak Inferno:</em> <strong id="streakCount">0</strong> Flames Burning!</h2>
+            <p>Stack 5 flames in a row to forge a badge of glory!</p>
+            <div id="badges">
+                <!-- Forge Badges populated by JS -->
+            </div>
+        </section>
+
+        <!-- Image: Vibrant streak icon -->
+        <img src="https://via.placeholder.com/150x150/FF6B35/FFFFFF?text=🔥+Inferno" alt="Streak Inferno Icon" class="vibrant-img">
+
+        <!-- Iframe: Embed motivational calendar (demo) -->
+        <iframe src="https://via.placeholder.com/400x300/4A90E2/FFFFFF?text=Quest+Calendar" title="Quest Calendar" width="400" height="300" class="vibrant-frame"></iframe>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 StreakForge. Forge your destiny! 🔥</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
